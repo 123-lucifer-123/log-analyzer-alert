@@ -1,0 +1,15 @@
+192.168.1.1 - - [07/Jun/2026:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1234
+192.168.1.2 - - [07/Jun/2026:10:00:02 +0000] "POST /api/login HTTP/1.1" 401 512
+192.168.1.105 - - [07/Jun/2026:10:00:03 +0000] "POST /api/login HTTP/1.1" 401 512
+192.168.1.105 - - [07/Jun/2026:10:00:04 +0000] "POST /api/login HTTP/1.1" 401 512
+192.168.1.105 - - [07/Jun/2026:10:00:05 +0000] "POST /api/login HTTP/1.1" 401 512
+192.168.1.3 - - [07/Jun/2026:10:00:06 +0000] "GET /dashboard HTTP/1.1" 200 5678
+192.168.1.4 - - [07/Jun/2026:10:00:07 +0000] "GET /missing-page HTTP/1.1" 404 321
+10.0.0.1 - - [07/Jun/2026:10:00:08 +0000] "GET /api/data HTTP/1.1" 500 128
+10.0.0.1 - - [07/Jun/2026:10:00:09 +0000] "GET /api/data HTTP/1.1" 500 128
+192.168.1.1 - - [07/Jun/2026:10:00:10 +0000] "GET /health HTTP/1.1" 200 45
+ERROR: Database connection timeout after 30s
+CRITICAL: Application crashed - out of memory
+WARNING: Disk usage at 85% on /dev/sda1
+INFO: Service restarted successfully
+ERROR: Failed to connect to Redis: Connection refused
